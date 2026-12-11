@@ -12,7 +12,7 @@
 ---
 ## Relato da atividade
 
-Nome do aluno e seu link do linkedin e github
+Amanda Lara Duarte da Costa / https://github.com/Amandalara
 
 ### Frontend mobile no navegador
 
